@@ -2,7 +2,7 @@
 
 // src/effects/metal.js
 var METAL_WAVE = `
-uniform float bd,ex,cH,dh,cl; float w(vec2 V,vec2 b){ if(!e)return 0.0; float y=T?atan(V.y,V.x)*2.0:V.x/(80.0*Q); return ex*(0.6*sin(y*1.3 + a*2.1)+ 0.4*sin(y*2.9 - a*2.7 + 1.3)); } vec3 e9(vec3 t,float bn){ float f9=-t.y; vec3 fM=mix(vec3(0.62,0.66,0.74),d(j(bn)),0.35); vec3 A=mix(vec3(0.05,0.055,0.07),fM,smoothstep(-0.25,0.35,f9)); A +=vec3(1.0)*exp(-pow((f9 - 0.05)/0.07,2.0))*0.9; A +=vec3(0.9)*exp(-pow((f9 - 0.75)/0.12,2.0))*0.5; return A; } vec4 H(vec4 m,vec2 b,vec2 A,float z,float f,vec2 P,float a9){ float c=clamp(0.5 - z*(S.x/v.x),0.0,1.0); float at=bd*0.5,ag=(f + at*0.9)/at; if(c<=0.0||!e||k<0.001||abs(ag)>=1.0)return m; vec2 aN=aj(b).n; float Z=min(k*1.5,1.0),y=sqrt(1.0 - ag*ag); float fJ=T?atan(P.y,P.x)*9.0:P.x*0.07/Q; float fD=0.6*sin(fJ + a*3.0)+ 0.4*sin(fJ*2.3 - a*2.1 + ag*2.0); vec3 ga=normalize(vec3(aN*ag + vec2(-aN.y,aN.x)*fD*cH*0.3,y)); vec3 bh=reflect(vec3(0.0,0.0,-1.0),ga); float ah=(T?atan(P.y,P.x)/ar:P.x*0.002/Q)+ a*0.05; vec3 l=e9(bh,ah); vec2 x=b + bh.xy*bd*0.6; vec4 a7=mix(B(D,h,b,x),B(E,i,b,x),step(0.0,f + dot(bh.xy,aN)*bd*0.6)); l=mix(l,a7.rgb/max(a7.a,1e-3),cl*a7.a*(0.4 + 0.6*y)); vec3 ax=normalize(vec3(-0.35,-0.6,0.72)); l +=pow(max(dot(ga,ax),0.0),60.0)*dh*1.4; l*=mix(0.35,1.0,smoothstep(0.0,0.45,y)); float O=smoothstep(1.0,0.86,abs(ag))*Z*c; return vec4(clamp(l,0.0,1.0)*O,O)+ m*(1.0 - O); }
+uniform float bi,eQ,cV,dx,cx; float x(vec2 Q,vec2 c){ if(!e)return 0.0; float C=R?atan(Q.y,Q.x)*2.0:Q.x/(80.0*V); return eQ*(0.6*sin(C*1.3 + a*2.1)+ 0.4*sin(C*2.9 - a*2.7 + 1.3)); } vec3 fw(vec3 t,float bk){ float fI=-t.y; vec3 bX=mix(vec3(0.62,0.66,0.74),d(m(bk)),0.35); vec3 v=mix(vec3(0.05,0.055,0.07),bX,smoothstep(-0.25,0.35,fI)); v +=vec3(1.0)*exp(-pow((fI - 0.05)/0.07,2.0))*0.9; v +=vec3(0.9)*exp(-pow((fI - 0.75)/0.12,2.0))*0.5; return v; } vec4 F(vec4 j,vec2 c,vec2 v,float w,float f,vec2 P,float aY){ float b=clamp(0.5 - w*(U.x/A.x),0.0,1.0); float ae=bi*0.5,ad=(f + ae*0.9)/ae; if(b<=0.0||!e||i<0.001||abs(ad)>=1.0)return j; vec2 aE=am(c).n; float ac=min(i*1.5,1.0),C=sqrt(1.0 - ad*ad); float ga=R?atan(P.y,P.x)*9.0:P.x*0.07/V; float f4=0.6*sin(ga + a*3.0)+ 0.4*sin(ga*2.3 - a*2.1 + ad*2.0); vec3 gD=normalize(vec3(aE*ad + vec2(-aE.y,aE.x)*f4*cV*0.3,C)); vec3 aG=reflect(vec3(0.0,0.0,-1.0),gD); float ak=(R?atan(P.y,P.x)/ay:P.x*0.002/V)+ a*0.05; vec3 g=fw(aG,ak); vec2 u=c + aG.xy*bi*0.6; vec4 bc=mix(G(I,k,c,u),G(J,l,c,u),step(0.0,f + dot(aG.xy,aE)*bi*0.6)); g=mix(g,bc.rgb/max(bc.a,1e-3),cx*bc.a*(0.4 + 0.6*C)); vec3 ar=normalize(vec3(-0.35,-0.6,0.72)); g +=pow(max(dot(gD,ar),0.0),60.0)*dx*1.4; g*=mix(0.35,1.0,smoothstep(0.0,0.45,C)); float O=smoothstep(1.0,0.86,abs(ad))*ac*b; return vec4(clamp(g,0.0,1.0)*O,O)+ j*(1.0 - O); }
 `;
 var PRESET = { palette: ["#C9D6FF", "#F2F6FF", "#FFE3C2", "#B9F3FF", "#E3C9FF"], band: 0.25, rimStrength: 0.55 };
 var METAL = {
@@ -31,7 +31,7 @@ var metal = Object.freeze({
     c.reflect = clamp(v("reflect"), 0, 1);
   },
   shader: Object.freeze({ key: "metal", chunk: METAL_WAVE }),
-  uniforms: (c) => ({ bd: c.thickness, ex: c.wobble, cH: c.ripple, dh: c.shine, cl: c.reflect })
+  uniforms: (c) => ({ bi: c.thickness, eQ: c.wobble, cV: c.ripple, dx: c.shine, cx: c.reflect })
 });
 export {
   METAL,

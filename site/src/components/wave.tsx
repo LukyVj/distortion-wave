@@ -28,8 +28,9 @@ import { metal } from "distortion-wave/metal";
 import { water } from "distortion-wave/water";
 import { vine } from "distortion-wave/vine";
 import { christmas } from "distortion-wave/christmas";
+import { vice } from "distortion-wave/vice";
 
-export const EFFECTS = { electric, pixel, glass, burn, ink, halftone, metal, water, vine, christmas };
+export const EFFECTS = { electric, pixel, glass, burn, ink, halftone, metal, water, vine, christmas, vice };
 export type EffectName = "wave" | keyof typeof EFFECTS;
 
 export const TUNING = {
@@ -217,6 +218,17 @@ const FX_TUNING = {
       { key: "bulbs", label: "Bulb spacing", min: 14, max: 80, step: 1, unit: "px" },
       { key: "cap", label: "Snow on top", min: 0, max: 30, step: 1, unit: "px" },
       { key: "frost", label: "Frost", min: 0, max: 2, step: 0.05, unit: "" },
+    ],
+  },
+  vice: {
+    label: "Vice",
+    keys: [
+      { key: "scene", label: "Sunset", min: 0, max: 1, step: 0.05, unit: "" },
+      { key: "zone", label: "Sunset depth", min: 0.2, max: 3, step: 0.05, unit: "×" },
+      { key: "sun", label: "Sun size", min: 0.2, max: 2, step: 0.05, unit: "×" },
+      { key: "palms", label: "Palm trees", min: 0, max: 4, step: 1, unit: "" },
+      { key: "neon", label: "Neon outline", min: 0, max: 1.5, step: 0.05, unit: "" },
+      { key: "glow", label: "Front glow", min: 1, max: 40, step: 1, unit: "px" },
     ],
   },
 } as const;

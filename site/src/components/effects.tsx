@@ -162,6 +162,15 @@ const LOOKS: LookCard[] = [
     meta: ["The calendar is still closed.", "Every door is open."],
     action: ["Open the calendar", "Start again"],
   },
+  {
+    effect: "vice",
+    name: "Vice",
+    caption: "Behind the front, a 1980s Miami sunset with palm trees, then the card comes back lit in pink and turquoise neon.",
+    tag: ["02:14 AM", "06:42 AM"],
+    title: ["Night drive", "Sunrise"],
+    meta: ["Ocean front, windows down.", "The neon is still on."],
+    action: ["Skip to sunrise", "Back to night"],
+  },
 ];
 
 function Look({ effect, paper, tag, title, meta, action }: LookCard) {

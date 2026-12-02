@@ -2,7 +2,7 @@
 
 // src/effects/halftone.js
 var HALFTONE_WAVE = `
-uniform float aG,bS,dN,dM,ev; float w(vec2 V,vec2 b){return 0.0;} vec4 H(vec4 m,vec2 b,vec2 A,float z,float f,vec2 P,float a9){ float c=clamp(0.5 - z*(S.x/v.x),0.0,1.0); float n=max(s*dN,aG*3.0); if(c<=0.0||!e||k<0.001||f>n*1.2||f<-n*2.0)return m; vec2 as=bO(bS)*b/aG,W=floor(as)+ 0.5,bi=bO(-bS)*(W*aG); float dt=aj(bi).d; vec4 a7=dt>0.0?B(E,i,bi,bi):B(D,h,bi,bi); if(a7.a<0.01)a7=dt>0.0?B(E,i,b,b):B(D,h,b,b); vec3 l=a7.rgb/max(a7.a,1e-3); float au=dot(l,vec3(0.299,0.587,0.114)); float aW=1.0 - smoothstep(n*0.1,n,dt>0.0?dt:-dt/1.6),Z=min(k*1.5,1.0); bool cC=au>0.5; float t=aG*0.5*dM*sqrt(clamp((cC?1.0 - au:au)*0.9 + 0.1,0.0,1.0))*(0.55 + 0.75*aW); float aK=length((fract(as)- 0.5)*aG),K=v.x/S.x; float G=clamp((t - aK)/K + 0.5,0.0,1.0); vec3 fw=d(j(W.x*0.021 + W.y*0.034 + a*0.15)); vec3 eQ=mix(cC?l*0.2:l,fw,ev*aW*aW),fs=cC?mix(l,vec3(1.0),0.4):l*0.14; vec4 at=vec4(mix(fs,eQ,G)*a7.a,a7.a); return mix(m,at,smoothstep(0.0,0.35,aW)*Z*c); }
+uniform float aP,b1,d5,d4,eO; float x(vec2 Q,vec2 c){return 0.0;} vec4 F(vec4 j,vec2 c,vec2 v,float w,float f,vec2 P,float aY){ float b=clamp(0.5 - w*(U.x/A.x),0.0,1.0); float o=max(p*d5,aP*3.0); if(b<=0.0||!e||i<0.001||f>o*1.2||f<-o*2.0)return j; vec2 as=bW(b1)*c/aP,Y=floor(as)+ 0.5,bm=bW(-b1)*(Y*aP); float dK=am(bm).d; vec4 bc=dK>0.0?G(J,l,bm,bm):G(I,k,bm,bm); if(bc.a<0.01)bc=dK>0.0?G(J,l,c,c):G(I,k,c,c); vec3 g=bc.rgb/max(bc.a,1e-3); float az=dot(g,vec3(0.299,0.587,0.114)); float aW=1.0 - smoothstep(o*0.1,o,dK>0.0?dK:-dK/1.6),ac=min(i*1.5,1.0); bool cQ=az>0.5; float t=aP*0.5*d4*sqrt(clamp((cQ?1.0 - az:az)*0.9 + 0.1,0.0,1.0))*(0.55 + 0.75*aW); float aI=length((fract(as)- 0.5)*aP),E=A.x/U.x; float B=clamp((t - aI)/E + 0.5,0.0,1.0); vec3 fW=d(m(Y.x*0.021 + Y.y*0.034 + a*0.15)); vec3 fd=mix(cQ?g*0.2:g,fW,eO*aW*aW),dO=cQ?mix(g,vec3(1.0),0.4):g*0.14; vec4 ae=vec4(mix(dO,fd,B)*bc.a,bc.a); return mix(j,ae,smoothstep(0.0,0.35,aW)*ac*b); }
 `;
 var PRESET = { palette: ["#00AEEF", "#EC008C", "#FFF200", "#FF6A3D"], band: 0.3, rimStrength: 0.55 };
 var HALFTONE = {
@@ -30,7 +30,7 @@ var halftone = Object.freeze({
     c.ink = clamp(v("ink"), 0, 1);
   },
   shader: Object.freeze({ key: "halftone", chunk: HALFTONE_WAVE }),
-  uniforms: (c) => ({ aG: c.cell, bS: c.angle, dN: c.zone, dM: c.size, ev: c.ink })
+  uniforms: (c) => ({ aP: c.cell, b1: c.angle, d5: c.zone, d4: c.size, eO: c.ink })
 });
 export {
   HALFTONE,

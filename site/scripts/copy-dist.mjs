@@ -2,7 +2,7 @@
 // and writes public/llms.txt (the docs an agent reads, linked from the Quick Start prompt).
 import { copyFile, mkdir, readFile, writeFile } from 'node:fs/promises';
 
-const FILES = ['distortion-wave', 'electric', 'pixel', 'glass', 'burn', 'ink', 'halftone', 'metal', 'water', 'vine', 'christmas', 'all'];
+const FILES = ['distortion-wave', 'electric', 'pixel', 'glass', 'burn', 'ink', 'halftone', 'metal', 'water', 'vine', 'christmas', 'vice', 'all'];
 await mkdir('public/dist', { recursive: true });
 await Promise.all(FILES.map((f) => copyFile(`../dist/${f}.iife.min.js`, `public/dist/${f}.iife.min.js`)));
 

@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- `distortion-wave/vice`, a new look (~2.3 kB gzipped): sunset in 1980s Miami. Behind the front, a sky from violet to orange, a striped sun, palm trees and the sun's reflection on the water; the outline lights up in pink and turquoise neon; the sparks are warm glowing dots. Keys: `scene`, `zone`, `sun`, `palms`, `neon`, `glow`. Also in `distortion-wave/all`.
 - Fix: rounded corners no longer open a hole (the page showing through, ringed by colour fringes) while the wave pulls and bends the content. Displaced samples stay inside the element's shape.
 
 ## 0.4.0 — 2026-11-15

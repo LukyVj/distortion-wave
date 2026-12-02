@@ -52,7 +52,8 @@ The wave (the core) is always there. Each other look (see [Effects](#effects)) i
 | `distortion-wave/water` | 1.2 kB | `water` |
 | `distortion-wave/vine` | 2.9 kB | `vine` |
 | `distortion-wave/christmas` | 2.6 kB | `christmas` |
-| `distortion-wave/all` | 28.7 kB | the core and every look |
+| `distortion-wave/vice` | 2.3 kB | `vice` |
+| `distortion-wave/all` | 30.3 kB | the core and every look |
 
 **Only some looks, with a bundler.** Import the core, then each look from its own entry. Only what you import ships: here 17 + 1.3 + 1.2 kB.
 
@@ -235,7 +236,7 @@ CDN: `https://cdn.jsdelivr.net/npm/distortion-wave@0.4/dist/pixel.js`, or `dist/
 
 ### More looks
 
-Eight more entries, each about 1 to 3 kB gzipped, same pattern: `import { glass } from 'distortion-wave/glass'`, then `effect: glass`. Every wave option still applies; each look adds its own keys (sizes at the 360 × 740 reference scale) and exports their defaults (`GLASS`, `BURN`, `INK`, `HALFTONE`, `METAL`, `WATER`, `VINE`, `CHRISTMAS`). A key shared by two looks means the same thing in both. A look can also bring its own spark shape (vine's sparks are leaves, christmas's are snowflakes).
+Nine more entries, each about 1 to 3 kB gzipped, same pattern: `import { glass } from 'distortion-wave/glass'`, then `effect: glass`. Every wave option still applies; each look adds its own keys (sizes at the 360 × 740 reference scale) and exports their defaults (`GLASS`, `BURN`, `INK`, `HALFTONE`, `METAL`, `WATER`, `VINE`, `CHRISTMAS`, `VICE`). A key shared by two looks means the same thing in both. A look can also bring its own spark shape (vine's sparks are leaves, christmas's are snowflakes, vice's are stars).
 
 **`distortion-wave/glass`** (~1.0 kB gzipped, `window.DistortionWaveGlass` from `dist/glass.iife.min.js`). Behind the front a thick slab of glass bends the content like a lens, splits it into RGB at its slopes and catches the light on its faces. Pale glass palette.
 
@@ -303,6 +304,15 @@ Eight more entries, each about 1 to 3 kB gzipped, same pattern: `import { glass 
 | `lights`, `bulbs` | `1`, `30` px | the string of lights (0 = none), distance between bulbs |
 | `cap` | `11` px | snow on the top edge, with icicles (0 = none) |
 | `frost` | `0.6` | frost and glints ahead of the front |
+
+**`distortion-wave/vice`** (~2.3 kB gzipped, `window.DistortionWaveVice` from `dist/vice.iife.min.js`). Sunset in 1980s Miami. Behind the front the element turns into a sunset for a moment (violet to pink to orange sky, a striped sun on the horizon, palm trees in silhouette, the sun breaking up on the water), then fades back as the front moves on. The front is a warm glowing edge, the outline lights up in pink and turquoise neon, and the sparks are warm glowing dots.
+
+| Key | Default | |
+|---|---|---|
+| `scene`, `zone` | `1`, `1` | opacity of the sunset (0 = none), how far behind the front it lasts (× the tail) |
+| `sun`, `palms` | `1`, `3` | size of the sun, number of palm trees (0 to 4) |
+| `neon` | `1` | the pink and turquoise neon on the outline (0 = none) |
+| `glow` | `10` px | reach of the front's glow |
 
 ## Examples
 
@@ -388,7 +398,7 @@ The `center` variant has its own values: see `PRESETS.center`.
 - `distortion-wave/electric`: `electric`, `electricBorder`, `ELECTRIC`, `BORDER` (see Effects).
 - `distortion-wave/pixel`: `pixel`, `PIXEL` (see Effects).
 - `distortion-wave/all`: everything above and every effect, in one entry.
-- `distortion-wave/glass`, `/burn`, `/ink`, `/halftone`, `/metal`, `/water`, `/vine`, `/christmas`: the look and its defaults, like `glass` and `GLASS` (see More looks).
+- `distortion-wave/glass`, `/burn`, `/ink`, `/halftone`, `/metal`, `/water`, `/vine`, `/christmas`, `/vice`: the look and its defaults, like `glass` and `GLASS` (see More looks).
 
 ## How it works
 
