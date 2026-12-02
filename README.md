@@ -52,8 +52,8 @@ The wave (the core) is always there. Each other look (see [Effects](#effects)) i
 | `distortion-wave/water` | 1.2 kB | `water` |
 | `distortion-wave/vine` | 2.9 kB | `vine` |
 | `distortion-wave/christmas` | 2.6 kB | `christmas` |
-| `distortion-wave/vice` | 1.7 kB | `vice` |
-| `distortion-wave/all` | 29.7 kB | the core and every look |
+| `distortion-wave/vice` | 2.3 kB | `vice` |
+| `distortion-wave/all` | 30.3 kB | the core and every look |
 
 **Only some looks, with a bundler.** Import the core, then each look from its own entry. Only what you import ships: here 17 + 1.3 + 1.2 kB.
 
@@ -305,14 +305,14 @@ Nine more entries, each about 1 to 3 kB gzipped, same pattern: `import { glass }
 | `cap` | `11` px | snow on the top edge, with icicles (0 = none) |
 | `frost` | `0.6` | frost and glints ahead of the front |
 
-**`distortion-wave/vice`** (~1.7 kB gzipped, `window.DistortionWaveVice` from `dist/vice.iife.min.js`). Neon. The front is a neon tube with a white-hot core, the content dims behind it with scanlines and a synthwave grid that recedes and scrolls, the outline lights up like a neon sign that sometimes flickers, and the sparks are glowing stars. Pink, violet, cyan and orange palette.
+**`distortion-wave/vice`** (~2.3 kB gzipped, `window.DistortionWaveVice` from `dist/vice.iife.min.js`). Sunset in 1980s Miami. Behind the front the element turns into a sunset for a moment (violet to pink to orange sky, a striped sun on the horizon, palm trees in silhouette, the sun breaking up on the water), then fades back as the front moves on. The front is a warm glowing edge, the outline lights up in pink and turquoise neon, and the sparks are warm glowing dots.
 
 | Key | Default | |
 |---|---|---|
-| `tube`, `glow` | `6`, `14` px | thickness of the neon tube, reach of its halo |
-| `grid`, `cell` | `1`, `26` px | the grid behind the front (0 = none), size of a cell near the front |
-| `sign`, `flicker` | `1`, `1` | the neon sign on the outline (0 = none), how often a segment flickers (0 = never) |
-| `scanlines` | `1` | scanlines behind the front (0 = none) |
+| `scene`, `zone` | `1`, `1` | opacity of the sunset (0 = none), how far behind the front it lasts (× the tail) |
+| `sun`, `palms` | `1`, `3` | size of the sun, number of palm trees (0 to 4) |
+| `neon` | `1` | the pink and turquoise neon on the outline (0 = none) |
+| `glow` | `10` px | reach of the front's glow |
 
 ## Examples
 

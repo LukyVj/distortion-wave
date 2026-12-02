@@ -12,7 +12,7 @@ const LOOKS = {
   water: ['wavelength', 'refraction', 'caustics', 'foam', 'tint'],
   vine: ['leaf', 'zone', 'bumps', 'fall', 'vine', 'vineWidth'],
   christmas: ['cane', 'stripe', 'snow', 'flake', 'lights', 'bulbs', 'cap', 'frost'],
-  vice: ['tube', 'glow', 'grid', 'cell', 'sign', 'flicker', 'scanlines'],
+  vice: ['scene', 'zone', 'sun', 'palms', 'neon', 'glow'],
 };
 const BEHAVIOUR = ['anticipation', 'travel', 'linger', 'amplitude', 'lensWidth', 'swell', 'aberration', 'blur', 'blurNear', 'blurAhead', 'blurBehind', 'pull', 'inhale', 'lean', 'speed', 'particles'];
 const HEX = /^#[0-9a-f]{6}$/i;

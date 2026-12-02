@@ -223,13 +223,12 @@ const FX_TUNING = {
   vice: {
     label: "Vice",
     keys: [
-      { key: "tube", label: "Neon tube", min: 2, max: 20, step: 0.5, unit: "px" },
-      { key: "glow", label: "Glow", min: 2, max: 40, step: 1, unit: "px" },
-      { key: "grid", label: "Grid", min: 0, max: 2, step: 0.05, unit: "" },
-      { key: "cell", label: "Grid cell", min: 8, max: 80, step: 1, unit: "px" },
-      { key: "sign", label: "Neon sign", min: 0, max: 1.5, step: 0.05, unit: "" },
-      { key: "flicker", label: "Flicker", min: 0, max: 5, step: 0.1, unit: "" },
-      { key: "scanlines", label: "Scanlines", min: 0, max: 2, step: 0.05, unit: "" },
+      { key: "scene", label: "Sunset", min: 0, max: 1, step: 0.05, unit: "" },
+      { key: "zone", label: "Sunset depth", min: 0.2, max: 3, step: 0.05, unit: "×" },
+      { key: "sun", label: "Sun size", min: 0.2, max: 2, step: 0.05, unit: "×" },
+      { key: "palms", label: "Palm trees", min: 0, max: 4, step: 1, unit: "" },
+      { key: "neon", label: "Neon outline", min: 0, max: 1.5, step: 0.05, unit: "" },
+      { key: "glow", label: "Front glow", min: 1, max: 40, step: 1, unit: "px" },
     ],
   },
 } as const;
