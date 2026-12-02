@@ -11,3 +11,4 @@ export * from './metal';
 export * from './water';
 export * from './vine';
 export * from './christmas';
+export * from './vice';

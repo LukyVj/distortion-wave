@@ -15,6 +15,7 @@ export const LOOKS = [
   { name: "water", label: "Water", global: "DistortionWaveWater" },
   { name: "vine", label: "Vine", global: "DistortionWaveVine" },
   { name: "christmas", label: "Christmas", global: "DistortionWaveChristmas" },
+  { name: "vice", label: "Vice", global: "DistortionWaveVice" },
 ] as const;
 export type Look = (typeof LOOKS)[number]["name"];
 

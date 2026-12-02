@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- `distortion-wave/vice`, a new look (~1.7 kB gzipped): neon. The front is a neon tube, a synthwave grid scrolls behind it with scanlines, the outline lights up like a neon sign that flickers, and the sparks are stars. Keys: `tube`, `glow`, `grid`, `cell`, `sign`, `flicker`, `scanlines`. Also in `distortion-wave/all`.
 - Fix: rounded corners no longer open a hole (the page showing through, ringed by colour fringes) while the wave pulls and bends the content. Displaced samples stay inside the element's shape.
 
 ## 0.4.0 — 2026-11-15

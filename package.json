@@ -51,6 +51,10 @@
       "types": "./types/christmas.d.ts",
       "import": "./dist/christmas.js"
     },
+    "./vice": {
+      "types": "./types/vice.d.ts",
+      "import": "./dist/vice.js"
+    },
     "./all": {
       "types": "./types/all.d.ts",
       "import": "./dist/all.js"

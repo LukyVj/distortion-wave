@@ -13,6 +13,7 @@ import { METAL } from "distortion-wave/metal";
 import { WATER } from "distortion-wave/water";
 import { VINE } from "distortion-wave/vine";
 import { CHRISTMAS } from "distortion-wave/christmas";
+import { VICE } from "distortion-wave/vice";
 import { Button } from "@ui-sdk/react/button";
 import {
   ColorPicker,
@@ -82,10 +83,11 @@ const EFFECT_ITEMS: { value: Settings["effect"]; label: string }[] = [
   { value: "water", label: "Water" },
   { value: "vine", label: "Vine" },
   { value: "christmas", label: "Christmas" },
+  { value: "vice", label: "Vice" },
 ];
 
 const BASE = PRESETS.vertical as Record<string, number>;
-const KEYS = { electric: ELECTRIC, pixel: PIXEL, glass: GLASS, burn: BURN, ink: INK, halftone: HALFTONE, metal: METAL, water: WATER, vine: VINE, christmas: CHRISTMAS };
+const KEYS = { electric: ELECTRIC, pixel: PIXEL, glass: GLASS, burn: BURN, ink: INK, halftone: HALFTONE, metal: METAL, water: WATER, vine: VINE, christmas: CHRISTMAS, vice: VICE };
 const preset = (e: keyof typeof EFFECTS) => (EFFECTS[e] as unknown as { preset: Record<string, number> }).preset;
 const BASES = Object.fromEntries([
   ["wave", BASE],

@@ -28,8 +28,9 @@ import { metal } from "distortion-wave/metal";
 import { water } from "distortion-wave/water";
 import { vine } from "distortion-wave/vine";
 import { christmas } from "distortion-wave/christmas";
+import { vice } from "distortion-wave/vice";
 
-export const EFFECTS = { electric, pixel, glass, burn, ink, halftone, metal, water, vine, christmas };
+export const EFFECTS = { electric, pixel, glass, burn, ink, halftone, metal, water, vine, christmas, vice };
 export type EffectName = "wave" | keyof typeof EFFECTS;
 
 export const TUNING = {
@@ -217,6 +218,18 @@ const FX_TUNING = {
       { key: "bulbs", label: "Bulb spacing", min: 14, max: 80, step: 1, unit: "px" },
       { key: "cap", label: "Snow on top", min: 0, max: 30, step: 1, unit: "px" },
       { key: "frost", label: "Frost", min: 0, max: 2, step: 0.05, unit: "" },
+    ],
+  },
+  vice: {
+    label: "Vice",
+    keys: [
+      { key: "tube", label: "Neon tube", min: 2, max: 20, step: 0.5, unit: "px" },
+      { key: "glow", label: "Glow", min: 2, max: 40, step: 1, unit: "px" },
+      { key: "grid", label: "Grid", min: 0, max: 2, step: 0.05, unit: "" },
+      { key: "cell", label: "Grid cell", min: 8, max: 80, step: 1, unit: "px" },
+      { key: "sign", label: "Neon sign", min: 0, max: 1.5, step: 0.05, unit: "" },
+      { key: "flicker", label: "Flicker", min: 0, max: 5, step: 0.1, unit: "" },
+      { key: "scanlines", label: "Scanlines", min: 0, max: 2, step: 0.05, unit: "" },
     ],
   },
 } as const;
